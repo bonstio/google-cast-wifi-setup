@@ -1,0 +1,15 @@
+# Secrets & temporary provisioning artifacts
+.env
+*.env
+*.key
+*.pem
+*pubkey*.txt
+*token*.txt
+*payload*.json
+gh_temp.xml
+
+# Python / uv caches
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
